@@ -121,7 +121,6 @@ class _DiaryHomeState extends State<DiaryHome> {
     final sCtrl = TextEditingController(text: item?.subject ?? '');
     final tCtrl = TextEditingController(text: item?.time ?? '08:30 - 09:15');
     final rCtrl = TextEditingController(text: item?.room ?? 'Каб. ');
-21:07
 final hCtrl = TextEditingController(text: item?.hw ?? '');
 
     showModalBottomSheet(
